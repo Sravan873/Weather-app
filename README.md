@@ -34,7 +34,7 @@ Weather-App/
 
 To run this project locally:
 1. Clone the repository
-git clone https://github.com/sannith18/Weather-App.git
+git clone https://github.com/Sravan873/Weather-app
 
 Navigate to the project directory
 cd Weather-App
