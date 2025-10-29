@@ -1,6 +1,6 @@
 🌦️ Weather App
 A modern and responsive Weather Application built using HTML, CSS, and JavaScript. It fetches real-time weather data using the " OpenWeatherMap API " and presents it with a clean and user-friendly interface.
-🔗Live Demo: [Weather App](https://sannith18.github.io/Weather-App/)
+🔗Live Demo: [Weather App](https://sravan873.github.io/Weather-app/)
 
 🌟 Features
 ✅ Search weather by city name  
